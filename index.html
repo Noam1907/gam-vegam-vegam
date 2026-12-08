@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
 <head>
-<!-- DESIGN-PASS by=lior on=2026-11-08 card=O-output/226-talk-after-photos-signup-2026-11-08/DESIGN-PASS-2026-11-08.md shots=O-output/226-talk-after-photos-signup-2026-11-08/shots resign=2026-11-08 change=sales page (Anat 8.11 rev): org door primary in hero, bar, after the past dates and in the booking band; past dates back as delivered proof; 2.11 hero photo and strip; next-date signup secondary -->
+<!-- DESIGN-PASS by=lior on=2026-12-07 card=O-output/274-talk-page-proof-2026-12-07/DESIGN-PASS-2026-12-07.md shots=O-output/274-talk-page-proof-2026-12-07/shots change=proof page (Anat 7.12): a four frame 6.9 photo strip inside the 6.9 quotes band, one more cleared 6.9 quote, the private 1.12 talk as a third delivered row -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- The Human is the Loop · main page, English (7.10). Anat's Claude Design file "The Human is the Loop - Talks EN"
@@ -139,6 +139,9 @@ html{scroll-behavior:smooth}
 .nx-done h3{margin:0 0 10px;font-family:'Rubik',sans-serif;font-weight:900;font-size:30px;line-height:1.1;color:#14162B}
 .nx-done p{margin:0;font-size:18px;line-height:1.6;color:#3A3C4D}
 .nx-done h3:focus{outline:none}
+/* 6.9 strip (Lior 7.12, card 274): the 2.11 strip's tile, four across, inside the 6.9 quotes band */
+.ph-strip.ph-4{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:40px}
+@media (max-width:760px){.ph-strip.ph-4{margin-bottom:32px}}
 </style>
 </head>
 <body>
@@ -230,8 +233,15 @@ html{scroll-behavior:smooth}
 <section id="quotes" class="sec" data-screen-label="quotes" aria-labelledby="quotes-label" style="max-width:1240px;margin:0 auto;padding:96px 28px 0">
   <div style="display:flex;align-items:baseline;gap:8px 20px;flex-wrap:wrap;margin-bottom:28px">
     <span id="quotes-label" style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.12em;color:#5C5E6E">FROM THE ROOM · TEL AVIV, SEP 6, 2026</span>
-    <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.12em;color:#5C5E6E">TRANSLATED FROM HEBREW</span>
   </div>
+  <!-- 6.9 PHOTO STRIP (Lior 7.12, card 274). Four of the six 6.9 frames already in the repo, cropped so no audience face is identifiable. -->
+  <ul class="ph-strip ph-4">
+    <li><img src="/img/6-9/r1-stage-agents.jpg" alt="Anat Weissman speaking in Tel Aviv, September 6, 2026" width="800" height="1000" loading="lazy" decoding="async"></li>
+    <li><img src="/img/6-9/r4-room-quote.jpg" alt="Anat Weissman speaking in Tel Aviv, September 6, 2026" width="800" height="1000" loading="lazy" decoding="async"></li>
+    <li><img src="/img/6-9/r2-room-thesis.jpg" alt="Anat Weissman speaking in Tel Aviv, September 6, 2026" width="800" height="1000" loading="lazy" decoding="async"></li>
+    <li><img src="/img/6-9/r3-room-wide.jpg" alt="Anat Weissman speaking in Tel Aviv, September 6, 2026" width="800" height="1000" loading="lazy" decoding="async"></li>
+  </ul>
+  <span style="display:block;margin-bottom:20px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.12em;color:#5C5E6E">TRANSLATED FROM HEBREW</span>
   <ul class="q-list">
     <li class="q"><blockquote>“I don’t think I’ve ever smiled this much at a talk You created an evening that was funny, stirring, fascinating and inspiring. I learned so much from you”</blockquote><p>Perlin Agranati</p></li>
     <li class="q"><blockquote>“A fascinating evening, full of humor and quite a few insights and thought-provoking points. I got to know you through Cleo, who turns out to be a proper Polish mother, but you leave her in the dust. Thank you for the opportunity”</blockquote><p>Smadar Tadmor</p></li>
@@ -241,28 +251,32 @@ html{scroll-behavior:smooth}
     <li class="q"><blockquote>“We’re the ones who got to know you live yesterday. So much humor, wit and work went into last night! Here’s to more agents and humanity, together!”</blockquote><p>Galit Gold</p></li>
     <li class="q"><blockquote>“As systems get smarter, the human doesn’t leave the process, the human is at its center. Judgment, context, sensitivity, the ability to connect the dots, to choose, to influence and to bring something truly our own, take on even more meaning.”</blockquote><p>Orit Stanton</p></li>
     <li class="q"><blockquote>“Thank you so much, you reminded me why being more human is always an advantage”</blockquote><p>Efrat Barak</p></li>
+    <li class="q"><blockquote>“Anat, thank you so much for an interesting and inspiring evening!”</blockquote><p>Hila</p></li>
   </ul>
 </section>
 
-<!-- PAST DATES (Anat 8.11: "אני רוצה שיהיו התאריכים שעברו, כי היו הרצאות"). Proof of delivered talks, never sold: no ticket, no price. Private talks stay off this list. -->
+<!-- PAST DATES (Anat 8.11: "אני רוצה שיהיו התאריכים שעברו, כי היו הרצאות"). Proof of delivered talks, never sold: no ticket, no price. 1.12 was a private talk (Anat 7.12: "also add the closed event date"): the date is shown, the host is not named. -->
 <section id="dates" class="sec" data-screen-label="dates-past" style="max-width:1240px;margin:0 auto;padding:96px 28px 40px">
   <div style="display:flex;align-items:baseline;gap:20px;flex-wrap:wrap;margin-bottom:12px">
     <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.12em;color:#5C5E6E">DATES · DELIVERED</span>
     <h2 style="margin:0;font-family:'Rubik',sans-serif;font-weight:900;font-size:clamp(40px,5vw,68px);line-height:1;color:#1C4FE0">Dates</h2>
   </div>
-  <p style="margin:0 0 40px;font-size:18px;line-height:1.7;color:#3A3C4D;max-width:640px">Twice so far. Next: your room.</p>
+  <p style="margin:0 0 40px;font-size:18px;line-height:1.7;color:#3A3C4D;max-width:640px">Three times so far. Next: your room.</p>
   <ol style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column">
+    <li class="ev" style="display:grid;grid-template-columns:200px 110px minmax(0,1fr) auto;gap:24px;align-items:center;padding:26px 0;border-top:2px solid #14162B">
+      <span style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'Rubik',sans-serif;font-weight:900;font-size:24px;line-height:1;white-space:nowrap">Dec 1, 2026</span><span style="font-size:15px;color:#5C5E6E">Tuesday</span></span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.1em;color:#F23A2E">IN ROOM</span>
+      <span class="ev-title" style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'Rubik',sans-serif;font-weight:900;font-size:20px;line-height:1.2">The Human is the Loop</span><span style="font-size:15px;color:#5C5E6E">Private event, Tel Aviv</span></span>
+    </li>
     <li class="ev" style="display:grid;grid-template-columns:200px 110px minmax(0,1fr) auto;gap:24px;align-items:center;padding:26px 0;border-top:2px solid #14162B">
       <span style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'Rubik',sans-serif;font-weight:900;font-size:24px;line-height:1;white-space:nowrap">Nov 2, 2026</span><span style="font-size:15px;color:#5C5E6E">Monday</span></span>
       <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.1em;color:#F23A2E">IN ROOM</span>
       <span class="ev-title" style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'Rubik',sans-serif;font-weight:900;font-size:20px;line-height:1.2">The Human is the Loop · Hebrew</span><span style="font-size:15px;color:#5C5E6E">Orca, Tel Aviv</span></span>
-      <span class="ev-cta" style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.1em;color:#5C5E6E;white-space:nowrap">TOOK PLACE</span>
     </li>
     <li class="ev" style="display:grid;grid-template-columns:200px 110px minmax(0,1fr) auto;gap:24px;align-items:center;padding:26px 0;border-top:2px solid #14162B">
       <span style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'Rubik',sans-serif;font-weight:900;font-size:24px;line-height:1;white-space:nowrap">Sep 6, 2026</span><span style="font-size:15px;color:#5C5E6E">Sunday</span></span>
       <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.1em;color:#F23A2E">IN ROOM</span>
       <span class="ev-title" style="display:flex;flex-direction:column;gap:4px"><span style="font-family:'Rubik',sans-serif;font-weight:900;font-size:20px;line-height:1.2">The Human is the Loop · Hebrew</span><span style="font-size:15px;color:#5C5E6E">Orca, Tel Aviv</span></span>
-      <span class="ev-cta" style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.1em;color:#5C5E6E;white-space:nowrap">TOOK PLACE</span>
     </li>
     <li style="border-top:2px solid #14162B"></li>
   </ol>
@@ -411,7 +425,7 @@ html{scroll-behavior:smooth}
 
 </div>
 
-<!-- FORM-FLOW store=https://seats.connecthedots.co/api/flow owner=Adam followup=48h -->
+<!-- FORM-FLOW store=https://seats.connecthedots.co/api/flow owner=Adam followup=48h mail=https://thehumanistheloop.co/mail/lead-confirm.html -->
 <script>
 (function(){
   function ph(ev,p){try{if(window.posthog&&posthog.capture)posthog.capture(ev,p||{},{transport:'sendBeacon'});}catch(e){}}
